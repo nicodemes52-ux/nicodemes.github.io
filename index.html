@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nicodemes — Développeur web freelance · Conakry</title>
-  <meta name="description" content="Nicodemes, développeur web à Conakry : sites web et applications de gestion pour les entrepreneurs et petites entreprises de Guinée.">
+<meta name="description" content="Nicodemes, développeur web à Conakry : sites web et applications de gestion pour les entrepreneurs et petites entreprises de Guinée.">
+<meta name="keywords" content="développeur web Conakry, application Windows, gestion boutique, site web Guinée, PHP, Laravel">
+<meta name="author" content="Nicodemes">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nicodemes — Développeur web à Conakry">
 <meta property="og:description" content="Sites web et applications de gestion pour les entrepreneurs et petites entreprises de Guinée.">
@@ -13,18 +15,20 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://nicodemes52-ux.github.io/nicodemes.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#000000">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Nicodemes","jobTitle":"Développeur web freelance","address":{"@type":"PostalAddress","addressLocality":"Conakry","addressCountry":"GN"},"url":"https://nicodemes52-ux.github.io/nicodemes.github.io/","sameAs":["https://github.com/nicodemes52-ux"]}</script>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="#accueil"><img src="images/logo.png" alt="Logo NCD" width="40" height="40">Nicodemes<b>.</b>dev</a>
-  <nav><a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#methode">Méthode</a><a href="#apropos">À propos</a></nav>
+  <a class="logo" href="#accueil"><img src="images/logo.png" alt="Logo NCD" width="36" height="36">Nicodemes<b>.</b>dev</a>
+  <nav id="menu"><a href="#services">Services</a><a href="#competences">Compétences</a><a href="#realisations">Réalisations</a><a href="#methode">Méthode</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
   <a class="cta" href="#contact">Me contacter</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
 </div></header>
 
 <main>
@@ -33,48 +37,65 @@
     <div>
       <span class="eyebrow">Développeur web freelance · Conakry</span>
       <h1>Des sites et applications qui font <em>grandir</em> votre activité.</h1>
-      <p class="lead">Je crée des sites web modernes et des applications simples pour les entrepreneurs et les petites entreprises de Guinée.</p>
+      <p class="lead">Je crée des sites web modernes et des applications de gestion pour les entrepreneurs et les petites entreprises de Guinée.</p>
       <div class="btns">
-        <a class="btn" href="https://wa.me/224620617673?text=Bonjour%20Nicodemes%2C%20j%27ai%20un%20projet%20web">Discutons sur WhatsApp</a>
-        <a class="btn ghost" href="#realisations">Voir mes réalisations</a>
+        <a class="btn" href="#realisations">Voir mes projets</a>
+        <a class="btn ghost" href="#contact">Me contacter</a>
       </div>
     </div>
     <div class="portrait">
-      <img src="images/portrait.jpg" alt="Nicodemes, développeur web freelance">
+      <img src="images/portrait.jpg" alt="Nicodemes, développeur web freelance" width="640" height="800">
       <div class="badge">Nicodemes<span>Développeur web · Génie informatique</span></div>
     </div>
   </div>
+  <div class="stats rv">
+    <div class="stat"><b>4</b><span>projets réalisés</span></div>
+    <div class="stat"><b>2</b><span>applications Windows</span></div>
+    <div class="stat"><b>5</b><span>technologies utilisées</span></div>
+    <div class="stat"><b>1</b><span>stage en entreprise</span></div>
+  </div>
 </div>
 
-<div class="strip"><div class="wrap">
-  <div><small>01</small>PHP</div><div><small>02</small>MySQL</div><div><small>03</small>JavaScript</div><div><small>04</small>HTML / CSS</div><div><small>05</small>Conakry, Guinée</div>
-</div></div>
-
 <section class="s" id="services"><div class="wrap">
-  <span class="eyebrow">Services</span>
-  <h2>Ce que je peux faire pour vous</h2>
-  <div class="svc">
+  <span class="eyebrow">Services</span><h2>Ce que je peux faire pour vous</h2>
+  <div class="svc rv">
     <div><span class="n">01</span><h3>Sites vitrines</h3><p>Un site clair, rapide et adapté au mobile pour présenter votre activité et inspirer confiance à vos futurs clients.</p></div>
     <div><span class="n">02</span><h3>Catalogues de produits</h3><p>Présentez vos produits avec photos et prix, et recevez les demandes de vos clients directement sur WhatsApp.</p></div>
-    <div><span class="n">03</span><h3>Applications de gestion</h3><p>Stocks, ventes, clients : un outil sur mesure pour gérer votre boutique ou votre entreprise sans complication.</p></div>
+    <div><span class="n">03</span><h3>Applications de gestion</h3><p>Stocks, ventes, dépenses : une application Windows sur mesure pour gérer votre boutique ou votre entreprise.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="competences"><div class="wrap">
+  <span class="eyebrow">Compétences</span><h2>Mes compétences techniques</h2>
+  <div class="skills rv">
+    <div class="sk"><h3>Frontend</h3>
+      <div class="row"><span class="ic">H5</span><div><div>HTML5</div><div class="bar"><i style="--l:85%"></i></div></div><small>Avancé</small></div>
+      <div class="row"><span class="ic">C3</span><div><div>CSS3</div><div class="bar"><i style="--l:80%"></i></div></div><small>Avancé</small></div>
+      <div class="row"><span class="ic">JS</span><div><div>JavaScript</div><div class="bar"><i style="--l:65%"></i></div></div><small>Intermédiaire</small></div></div>
+    <div class="sk"><h3>Backend &amp; base de données</h3>
+      <div class="row"><span class="ic">PHP</span><div><div>PHP</div><div class="bar"><i style="--l:70%"></i></div></div><small>Intermédiaire</small></div>
+      <div class="row"><span class="ic">LV</span><div><div>Laravel</div><div class="bar"><i style="--l:45%"></i></div></div><small>En progression</small></div>
+      <div class="row"><span class="ic">SQL</span><div><div>MySQL</div><div class="bar"><i style="--l:70%"></i></div></div><small>Intermédiaire</small></div></div>
+    <div class="sk"><h3>Outils</h3>
+      <div class="row"><span class="ic">Git</span><div><div>Git &amp; GitHub</div><div class="bar"><i style="--l:65%"></i></div></div><small>Intermédiaire</small></div>
+      <div class="row"><span class="ic">VS</span><div><div>Visual Studio</div><div class="bar"><i style="--l:75%"></i></div></div><small>Avancé</small></div></div>
+    <div class="sk"><h3>Domaines</h3><div class="tags"><span>Sites vitrines</span><span>Marketplace</span><span>Gestion de stock</span><span>Ventes / caisse</span><span>Applications Windows</span><span>Applications hors connexion</span></div></div>
   </div>
 </div></section>
 
 <section class="s" id="realisations"><div class="wrap">
-  <span class="eyebrow">Réalisations</span>
-  <h2>Projets sélectionnés</h2>
+  <span class="eyebrow">Réalisations</span><h2>Projets sélectionnés</h2>
   <div class="projects">
-<article class="proj"><img class="shot" src="images/nicodeal-1.jpg" alt="Accueil de NicoDeal GN"><div class="thumbs"><button type="button" aria-label="Accueil" aria-current="true"><img src="images/nicodeal-1.jpg" alt="Accueil de NicoDeal GN"></button><button type="button" aria-label="Derniers produits"><img src="images/nicodeal-2.jpg" alt="Derniers produits de NicoDeal GN"></button><button type="button" aria-label="Page À propos"><img src="images/nicodeal-3.jpg" alt="Page À propos de NicoDeal GN"></button></div><div class="t"><div class="note">Projet personnel · en finalisation</div><h3>NicoDeal GN — Marketplace</h3><p>Plateforme pour acheter et vendre en Guinée : catalogue par catégories, recherche, publication de produits par les vendeurs, panier, notes des acheteurs, contact direct du vendeur sur WhatsApp et espace d'administration.</p><div class="tags"><span>Marketplace</span><span>WhatsApp</span><span>Espace admin</span></div></div></article>
-<article class="proj"><img class="shot" src="images/gestionboutique-1.jpg" alt="Connexion de GestionBoutique"><div class="thumbs"><button type="button" aria-label="Connexion" aria-current="true"><img src="images/gestionboutique-1.jpg" alt="Connexion de GestionBoutique"></button><button type="button" aria-label="Gestion du stock"><img src="images/gestionboutique-2.jpg" alt="Gestion du stock de GestionBoutique"></button><button type="button" aria-label="Gestion des fournisseurs"><img src="images/gestionboutique-3.jpg" alt="Gestion des fournisseurs de GestionBoutique"></button></div><div class="t"><div class="note">Projet personnel · En vente</div><h3>GestionBoutique</h3><p>Application Windows de gestion pour boutique : produits avec prix d'achat et de vente en GNF, suivi du stock avec alertes de stock faible, ventes / caisse, clients, fournisseurs et rapports.</p><div class="tags"><span>Application Windows</span><span>Gestion de stock</span><span>Ventes / caisse</span><span>Visual Studio 2026</span></div></div></article>
-<article class="proj"><img class="shot" src="images/gestiondepenses-1.jpg" alt="Connexion de GestionDépenses"><div class="thumbs"><button type="button" aria-label="Connexion" aria-current="true"><img src="images/gestiondepenses-1.jpg" alt="Connexion de GestionDépenses"></button><button type="button" aria-label="Tableau de bord"><img src="images/gestiondepenses-2.jpg" alt="Tableau de bord de GestionDépenses"></button><button type="button" aria-label="Gestion du budget"><img src="images/gestiondepenses-3.jpg" alt="Gestion du budget dans GestionDépenses"></button></div><div class="t"><div class="note">Projet personnel · Application Windows</div><h3>GestionDépenses</h3><p>Application Windows pour suivre ses dépenses : catégories, budget mensuel avec alertes, rapports par mois et par catégorie. Fonctionne sans connexion Internet.</p><div class="tags"><span>Application Windows</span><span>Budget mensuel</span><span>Hors connexion</span><span>Visual Studio 2026</span></div></div></article>
-<article class="proj"><img class="shot" src="images/pharmacie-1.jpg" alt="Page d'accueil du site NICODEMES"><div class="thumbs"><button type="button" aria-label="Page d'accueil du site NICODEMES" aria-current="true"><img src="images/pharmacie-1.jpg" alt="Page d'accueil du site NICODEMES"></button><button type="button" aria-label="Page Services"><img src="images/pharmacie-2.jpg" alt="Page Services"></button><button type="button" aria-label="Page Contact"><img src="images/pharmacie-3.jpg" alt="Page Contact"></button><button type="button" aria-label="Page Connexion"><img src="images/pharmacie-4.jpg" alt="Page Connexion"></button></div><div class="t"><div class="note">Projet universitaire · en groupe · testé en local</div><h3>Site vitrine de pharmacie « NICODEMES »</h3><p>Site de 4 pages (accueil, services, contact, connexion), responsive, avec animations et FAQ interactive. Projet front-end ; la partie serveur (connexion, envoi du formulaire en PHP / MySQL) constitue la phase suivante.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WampServer</span></div></div></article>
+<article class="proj rv"><img class="shot" src="images/nicodeal-1.jpg" alt="Accueil de NicoDeal GN" loading="lazy"><div class="thumbs"><button type="button" aria-label="Accueil" aria-current="true"><img src="images/nicodeal-1.jpg" alt="Accueil de NicoDeal GN"></button><button type="button" aria-label="Derniers produits"><img src="images/nicodeal-2.jpg" alt="Derniers produits de NicoDeal GN"></button><button type="button" aria-label="Page À propos"><img src="images/nicodeal-3.jpg" alt="Page À propos de NicoDeal GN"></button></div><div class="t"><div class="note">Projet majeur · en finalisation</div><h3>NicoDeal GN — Marketplace</h3><p>Plateforme pour acheter et vendre en Guinée.</p><ul class="feat"><li>Catalogue par catégories et recherche</li><li>Publication de produits par les vendeurs</li><li>Panier et notes des acheteurs</li><li>Contact direct du vendeur sur WhatsApp</li><li>Espace d'administration</li></ul><div class="tags"><span>Marketplace</span><span>WhatsApp</span><span>Espace admin</span></div></div></article>
+<article class="proj rv"><img class="shot" src="images/gestionboutique-1.jpg" alt="Connexion de GestionBoutique" loading="lazy"><div class="thumbs"><button type="button" aria-label="Connexion" aria-current="true"><img src="images/gestionboutique-1.jpg" alt="Connexion de GestionBoutique"></button><button type="button" aria-label="Gestion du stock"><img src="images/gestionboutique-2.jpg" alt="Gestion du stock de GestionBoutique"></button><button type="button" aria-label="Gestion des fournisseurs"><img src="images/gestionboutique-3.jpg" alt="Gestion des fournisseurs de GestionBoutique"></button></div><div class="t"><div class="note sale">En vente</div><h3>GestionBoutique</h3><p>Application Windows de gestion pour boutique, installable et simple d'utilisation.</p><ul class="feat"><li>Produits avec prix d'achat et de vente en GNF</li><li>Stock avec alertes de stock faible</li><li>Ventes / caisse, clients et fournisseurs</li><li>Rapports et tableau de bord</li></ul><div class="tags"><span>Application Windows</span><span>Visual Studio 2026</span><span>Gestion de stock</span></div><div class="btns" style="margin-top:16px"><a class="btn" href="https://wa.me/224620617673?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20GestionBoutique">Acheter / demander une démo</a></div></div></article>
+<article class="proj rv"><img class="shot" src="images/gestiondepenses-1.jpg" alt="Connexion de GestionDépenses" loading="lazy"><div class="thumbs"><button type="button" aria-label="Connexion" aria-current="true"><img src="images/gestiondepenses-1.jpg" alt="Connexion de GestionDépenses"></button><button type="button" aria-label="Tableau de bord"><img src="images/gestiondepenses-2.jpg" alt="Tableau de bord de GestionDépenses"></button><button type="button" aria-label="Gestion du budget"><img src="images/gestiondepenses-3.jpg" alt="Gestion du budget dans GestionDépenses"></button></div><div class="t"><div class="note">Projet personnel · Application Windows</div><h3>GestionDépenses</h3><p>Suivez vos dépenses sans connexion Internet.</p><ul class="feat"><li>Fonctionne entièrement hors connexion</li><li>Catégories de dépenses</li><li>Budget mensuel avec alertes</li><li>Rapports par mois et par catégorie</li></ul><div class="tags"><span>Application Windows</span><span>Hors connexion</span><span>Budget mensuel</span><span>Visual Studio 2026</span></div></div></article>
+<article class="proj rv"><img class="shot" src="images/pharmacie-1.jpg" alt="Page d'accueil du site NICODEMES" loading="lazy"><div class="thumbs"><button type="button" aria-label="Accueil" aria-current="true"><img src="images/pharmacie-1.jpg" alt="Page d'accueil du site NICODEMES"></button><button type="button" aria-label="Page Services"><img src="images/pharmacie-2.jpg" alt="Page Services"></button><button type="button" aria-label="Page Contact"><img src="images/pharmacie-3.jpg" alt="Page Contact"></button><button type="button" aria-label="Page Connexion"><img src="images/pharmacie-4.jpg" alt="Page Connexion"></button></div><div class="t"><div class="note">Projet universitaire · en groupe · testé en local</div><h3>Site vitrine de pharmacie « NICODEMES »</h3><p>Site de 4 pages (accueil, services, contact, connexion), responsive, avec animations et FAQ interactive.</p><ul class="feat"><li>Front-end terminé : 4 pages, animations, FAQ</li><li>À développer : connexion et envoi du formulaire en PHP / MySQL</li></ul><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WampServer</span></div></div></article>
   </div>
 </div></section>
 
 <section class="s" id="methode"><div class="wrap">
-  <span class="eyebrow">Méthode</span>
-  <h2>Comment on travaille ensemble</h2>
-  <div class="steps">
+  <span class="eyebrow">Méthode</span><h2>Comment on travaille ensemble</h2>
+  <div class="steps rv">
     <div class="step"><b>1. Écoute</b><p>Je comprends votre activité et votre besoin.</p></div>
     <div class="step"><b>2. Proposition</b><p>Je vous présente une solution claire et un délai.</p></div>
     <div class="step"><b>3. Création</b><p>Je développe et vous montre l'avancement.</p></div>
@@ -82,11 +103,19 @@
   </div>
 </div></section>
 
-<section class="s" id="apropos"><div class="wrap about">
-  <div><span class="eyebrow">À propos</span><h2 style="margin-bottom:0">Un développeur proche de vos besoins</h2></div>
+<section class="s" id="apropos"><div class="wrap about rv">
+  <div><span class="eyebrow">À propos</span><h2>Un développeur proche de vos besoins</h2>
+    <div class="tl">
+      <div><b>Licence en Génie Informatique (3<sup>e</sup> année)</b><span>Université Ahmadou Dieng de Sangoyah, Conakry</span></div>
+      <div><b>Stage en prestation de services</b><span>Dabola, 2025 – 2026</span></div>
+    </div>
+    <a class="btn ghost" href="cv-nicodemes.pdf" download>Télécharger mon CV (PDF)</a>
+  </div>
   <div>
-    <p>Étudiant en génie informatique à l'Université Ahmadou Dieng de Sangoyah, à Conakry, je conçois des sites web et des outils de gestion sur mesure pour les entrepreneurs et les petits commerces. Je travaille avec HTML, CSS, JavaScript, PHP et Laravel pour vous livrer des solutions claires, fiables et adaptées à votre activité.</p>
-    <div class="stack"><span>HTML / CSS</span><span>JavaScript</span><span>PHP · MySQL</span><span>Laravel</span></div>
+    <p>Étudiant en génie informatique, je conçois des sites web et des outils de gestion sur mesure pour les entrepreneurs et les petits commerces. Je travaille avec HTML, CSS, JavaScript, PHP et Laravel pour vous livrer des solutions claires, fiables et adaptées à votre activité.</p>
+    <p>Je suis passionné par la programmation : chaque projet est pour moi l'occasion d'apprendre et de résoudre un vrai problème.</p>
+    <b>Mes objectifs</b>
+    <ul class="goals"><li>Devenir un développeur full-stack reconnu en Guinée</li><li>Créer des applications utiles aux petites entreprises</li><li>Obtenir des contrats et collaborer avec des partenaires</li></ul>
   </div>
 </div></section>
 </main>
@@ -95,14 +124,25 @@
   <span class="eyebrow">Contact</span>
   <h2>Un projet en tête ?<br>Parlons-en.</h2>
   <p>Décrivez-moi votre besoin, je vous réponds rapidement avec une proposition adaptée.</p>
-  <div class="btns" style="justify-content:center">
+  <div class="btns">
     <a class="btn" href="https://wa.me/224620617673?text=Bonjour%20Nicodemes%2C%20j%27ai%20un%20projet%20web">WhatsApp</a>
     <a class="btn ghost" href="mailto:nicodemes52@gmail.com">nicodemes52@gmail.com</a>
+    <a class="btn ghost" href="https://github.com/nicodemes52-ux" target="_blank" rel="noopener">GitHub</a>
   </div>
   <div class="links">+224 620 61 76 73</div>
 </div></section>
-<footer>© 2026 Nicodemes — Développeur web freelance, Conakry</footer>
-<script>document.querySelectorAll('.proj').forEach(function(p){var m=p.querySelector('.shot'),bs=p.querySelectorAll('.thumbs button');bs.forEach(function(b){b.addEventListener('click',function(){var i=b.querySelector('img');m.src=i.src;m.alt=i.alt;bs.forEach(function(x){x.removeAttribute('aria-current')});b.setAttribute('aria-current','true')})})})</script>
+<footer>© 2026 Nicodemes — Développeur web freelance, Conakry · <a href="#accueil">Haut de page</a></footer>
+<button id="top" aria-label="Retour en haut">↑</button>
+<script>
+document.querySelectorAll('.proj').forEach(function(p){var m=p.querySelector('.shot'),bs=p.querySelectorAll('.thumbs button');bs.forEach(function(b){b.addEventListener('click',function(){var i=b.querySelector('img');m.src=i.src;m.alt=i.alt;bs.forEach(function(x){x.removeAttribute('aria-current')});b.setAttribute('aria-current','true')})})});
+var bg=document.getElementById('burger'),mn=document.getElementById('menu');
+bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+var tp=document.getElementById('top');window.addEventListener('scroll',function(){tp.classList.toggle('show',window.scrollY>500)});
+tp.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
 <script data-goatcounter="https://nicodemes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
